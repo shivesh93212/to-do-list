@@ -1,0 +1,100 @@
+/* 🌿 Basic Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bfd9bf;   /* soft green background */
+    margin: 0;
+    padding: 0;
+
+    /* Center everything vertically & horizontally */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+}
+
+/* 📝 New Task Section */
+.newtask {
+    text-align: center;
+    margin-top: 120px;  /* Adjust vertical spacing from top */
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ✏️ Input Box */
+#taskinput {
+    width: 300px;
+    padding: 10px 15px;
+    border: 2px solid #0077b6;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* ➕ Add Button */
+#addtask {
+    cursor: pointer;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-left: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover Effect for Add Button */
+#addtask:hover {
+    background-color: #023e8a;
+}
+
+
+.tasklist {
+    text-align: center;
+    background-color: white;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.tasklist h2 {
+    margin-bottom: 15px;
+}
+
+
+.tasklist ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Each Task Item */
+.tasklist li {
+    background-color: #f1f1f1;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ❌ Delete Button */
+.tasklist button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 5px 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect for delete */
+.tasklist button:hover {
+    background-color: darkred;
+}

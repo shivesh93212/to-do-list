@@ -1,0 +1,42 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="newtask">
+        <form action="/add" method="post">
+       <input type="text" id="taskinput" name="task" placeholder="New Task... "required>
+        <button id ="addtask" type="submit">Add</button>
+        </form>
+    </div>
+    
+    <div class="tasklist">
+        <h2>Task List</h2>
+
+        <ul> 
+
+            {% for task in tasks %}
+            <li>
+                {{task}}
+                <form action="/delete/{{ loop.index0 }}" method="post" style="display:inline;">
+                    <button type="submit">❌</button>
+                </form>
+            </li>
+            {% else %}
+            <p>No Task Available</p>
+            {% endfor %}
+        </ul>
+       
+        
+    </div>
+
+
+    
+</body>
+</html>
